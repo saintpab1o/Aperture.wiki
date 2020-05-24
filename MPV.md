@@ -1,9 +1,9 @@
-Aperture - (the amount of light which enters a cameras lens) .
+**Aperture** - (the amount of light which enters a cameras lens) .
 
-A clone of 500px , a platform for photographers to share their images and explore the work of others.
+A clone of [500px](https://web.500px.com/) , a platform for photographers to share their images and explore the work of others.
 
 
-##1. Hosting on Heroku  (1 Day) (6/1/2020)
+**1. Hosting on Heroku  (1 Day) (6/1/2020)**
 
 
 ##2. ## Create new account, login, and guest/demo login  (2 days) (6/3/2020)
