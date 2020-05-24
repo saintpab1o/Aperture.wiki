@@ -12,7 +12,7 @@ A clone of [500px](https://web.500px.com/) , a platform for photographers to sha
 
      Allow user to signup , sign in, sign, out.
      Create demo feature for guests to access website.
-     Guests cannot upload follow or like but can count towards views
+     Guests cannot upload, follow or like but can count towards views
 
 ****
 
