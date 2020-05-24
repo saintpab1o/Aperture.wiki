@@ -6,14 +6,14 @@ A clone of [500px](https://web.500px.com/) , a platform for photographers to sha
 **1. Hosting on Heroku  (1 Day) (6/1/2020)**
 
 
-##2.**Create new account, login, and guest/demo login  (2 days) (6/3/2020)**
+2.**Create new account, login, and guest/demo login  (2 days) (6/3/2020)**
 
     Allow user to signup , sign in, sign, out.
     Create demo feature for guests to access website.
     Guests cannot upload follow or like  but can count towards views
 
 
-##3. **Upload Image/Post (2 days) (6/5/2020)**
+3. **Upload Image/Post (2 days) (6/5/2020)**
     
       When logged in a user can upload images.
       Images can be viewed by all users and guests(not logged in).
