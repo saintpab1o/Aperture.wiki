@@ -75,8 +75,13 @@ ________________________________________________________________________________
 BONUS/FUTURE FEATURES
 
 **Tags** - Images grouped by popular hashtags.
+****
 **Comments** - Users can comment on images.
+****
 **Messaging** - Live chat
+****
 **Notifications** - Users are alerted to likes, comments , messages and follows.
+****
 **Hire** - Users Can book photographers for their services.
+****
 **Colab** - Brands post project requests for photographers to submit proposals and estimates. 
