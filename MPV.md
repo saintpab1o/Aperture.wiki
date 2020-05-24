@@ -12,13 +12,13 @@ A clone of [500px](https://web.500px.com/) , a platform for photographers to sha
 
      Allow user to signup , sign in, sign, out.
      Create demo feature for guests to access website.
-     Guests cannot upload follow or like  but can count towards views
+     Guests cannot upload follow or like but can count towards views
 
 ****
 
 
 
-**3. Upload Image/Post (2 days) (6/5/2020**
+**3. Upload Image/Post (2 days) (6/5/2020)**
 
       When logged in a user can upload/post images.
       Images can be viewed by all users and guests(not logged in).
