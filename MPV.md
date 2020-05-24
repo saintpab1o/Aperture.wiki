@@ -1,9 +1,10 @@
-**Aperture** - (the amount of light which enters a cameras lens) .
-
+# ****Aperture**** 
+****
 A clone of [500px](https://web.500px.com/) , a platform for photographers to share their images and explore the work of others.
 
 
 **1. Hosting on Heroku  (1 Day) (6/1/2020)**
+****
 
 
 
@@ -13,38 +14,52 @@ A clone of [500px](https://web.500px.com/) , a platform for photographers to sha
      Create demo feature for guests to access website.
      Guests cannot upload follow or like  but can count towards views
 
+****
 
 
-3. **Upload Image/Post (2 days) (6/5/2020)**
-    
+
+ 3.**Upload Image/Post (2 days) (6/5/2020**
+
       When logged in a user can upload images.
       Images can be viewed by all users and guests(not logged in).
+****
 
 
-4. **Following Feature (2 days) (6/7/2020)**
+
+ 4.**Following Feature (2 days) (6/7/2020)**
 
     A user can follow another user.
     Follower count incremented.
+****
 
 
 
-5. **Discover Feed ('The Black Room') (2 days) (6/9/2020)**
+
+ 5.**Discover Feed ('The Black Room') (2 days) (6/9/2020)**
 
     Users will have an infinite scroll, gallery style feed of images posted by all users.
     Images will also feature title, location, and elapsed time since posted.
+****
 
 
 
-6. **Profile page (2 days) (6/11/2020)**
+    
+ 6.**Profile page (2 days) (6/11/2020)**
 
     Views, follower and following count
     A follower count and list of of followers is featured.
     Users "Top Shots" (most popular images, 6) sorted by highest view/like combination is 
-    presented. 
+    presented.
+***
+
+
+
+
 
 
  
 7. **Production README (.5 day) (6/13/2020)**
+****
 
 
 
@@ -52,9 +67,12 @@ A clone of [500px](https://web.500px.com/) , a platform for photographers to sha
 
 
 
-**8. Likes (1day) (6/14/2020)**
+ 8.**Likes (1day) (6/14/2020)**
 
-   User can Like Images.
+    User can Like Images.
+****
+
+
 
 __________________________________________________________________________________________________
 
