@@ -18,19 +18,19 @@ A clone of [500px](https://web.500px.com/) , a platform for photographers to sha
       When logged in a user can upload images.
       Images can be viewed by all users and guests(not logged in).
 
-##4. **Following Feature (2 days) (6/7/2020)**
+4. **Following Feature (2 days) (6/7/2020)**
 
     A user can follow another user.
     Follower count incremented.
 
 
-##5. **Discover Feed ('The Black Room') (2 days) (6/9/2020)**
+5. **Discover Feed ('The Black Room') (2 days) (6/9/2020)**
 
     Users will have an infinite scroll, gallery style feed of images posted by all users.
     Images will also feature title, location, and elapsed time since posted.
 
 
-##6. **Profile page (2 days) (6/11/2020)**
+6. **Profile page (2 days) (6/11/2020)**
 
     Views, follower and following count
     A follower count and list of of followers is featured.
@@ -38,12 +38,12 @@ A clone of [500px](https://web.500px.com/) , a platform for photographers to sha
     presented. 
 
  
-##7. **Production README (.5 day) (6/13/2020)**
+7. **Production README (.5 day) (6/13/2020)**
 
 
-**##BONUS**
+**BONUS**
 
-**##8. Likes (1day) (6/14/2020)**
+**8. Likes (1day) (6/14/2020)**
 
    User can Like Images.
 
