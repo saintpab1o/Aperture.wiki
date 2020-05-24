@@ -35,7 +35,7 @@ A clone of [500px](https://web.500px.com/) , a platform for photographers to sha
 
 
 
-**5. Discover Feed ('The Black Room') (2 days) (6/9/2020)**
+**5. Discover Feed ('The Dark Room') (2 days) (6/9/2020)**
 
     Users will have an infinite scroll, gallery style feed of images posted by all users.
     Images will also feature title, location, and elapsed time since posted.
