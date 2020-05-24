@@ -7,11 +7,11 @@ A clone of [500px](https://web.500px.com/) , a platform for photographers to sha
 
 
 
-2.**Create new account, login, and guest/demo login  (2 days) (6/3/2020)**
+ 2.**Create new account, login, and guest/demo login  (2 days) (6/3/2020)**
 
-    Allow user to signup , sign in, sign, out.
-    Create demo feature for guests to access website.
-    Guests cannot upload follow or like  but can count towards views
+     Allow user to signup , sign in, sign, out.
+     Create demo feature for guests to access website.
+     Guests cannot upload follow or like  but can count towards views
 
 
 
