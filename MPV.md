@@ -67,11 +67,6 @@ A clone of [500px](https://web.500px.com/) , a platform for photographers to sha
 
 
 
-
-
-__________________________________________________________________________________________________
-
-
 BONUS/FUTURE FEATURES
 
 **Tags** - Images grouped by popular hashtags.
