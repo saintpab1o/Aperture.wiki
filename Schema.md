@@ -33,3 +33,28 @@
 * index on title
 * index on location
 * index on photographer_id
+
+<br>
+
+## `Follows`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | interger  | not null, primary key |
+| follower_id | interger  | not null, indexed, foreign key |
+| followee_id | interger  | not null, indexed, foreign key|
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+<br>
+
+## `Likes`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | interger  | not null, primary key          |
+| liker_id    | interger  | not,null, indexed, foreign key |
+| photo_id    | interger  | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
