@@ -24,8 +24,8 @@
 |-----------------|-----------|-------------------------------|
 | id              | integer  | not null, primary key         |
 | title           | string    | not null, indexed             |
-| location        | string    | optional                      |
-| description     | string    | optional                      |
+| location        | string    | optional, indexed                     |
+| description     | string    | optional, indexed                      |
 | photographer_id | integer   | not null, indexed, foreign key |
 | created_at      | datetime  | not null                      |
 | updated_at      | datetime  | not null                      |
