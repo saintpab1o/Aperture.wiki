@@ -26,16 +26,8 @@ A clone of [500px](https://web.500px.com/) , a platform for photographers to sha
 
 
 
-**4. Following Feature (2 days) (6/7/2020)**
 
-    A user can follow another user.
-    Follower count incremented.
-****
-
-
-
-
-**5. Discover Feed ('The Dark Room') (2 days) (6/9/2020)**
+**4. Discover Feed ('The Dark Room') (2 days) (6/9/2020)**
 
     Users will have an infinite scroll, gallery style feed of images posted by all users.
     Images will also feature title, location, and elapsed time since posted.
@@ -43,7 +35,6 @@ A clone of [500px](https://web.500px.com/) , a platform for photographers to sha
 
 
 
-    
 **6. Profile page (2 days) (6/11/2020)**
 
     Views, follower and following count
@@ -51,6 +42,11 @@ A clone of [500px](https://web.500px.com/) , a platform for photographers to sha
     presented.
 ***
 
+**6. Following Feature (2 days) (6/7/2020)**
+
+    A user can follow another user.
+    Follower count incremented.
+****
 
 
 **7. Production README (.5 day) (6/13/2020)**
