@@ -37,9 +37,8 @@ A clone of [500px](https://web.500px.com/) , a platform for photographers to sha
 
 **6. Profile page (2 days) (6/11/2020)**
 
-    Views, follower and following count
-    Users "Top Shots" (most popular images, 6) sorted by highest view/like combination is 
-    presented.
+    follower and following count
+    Users most recent posts/photos presented.
 ***
 
 **6. Following Feature (2 days) (6/7/2020)**
