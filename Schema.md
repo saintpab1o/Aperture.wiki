@@ -23,8 +23,8 @@
 | column name     | data type | details                       |
 |-----------------|-----------|-------------------------------|
 | id              | integer   | not null, primary key         |
-| caption         | string    | not null,                     |
-| location        | string    | not null, indexed               |
+| caption         | string    | optional,                     |
+| location        | string    | optional, indexed               |
 | photographer_id | integer   | not null, indexed, foreign key |
 | views           | interger  | default: 0
 | created_at      | datetime  | not null                      |
