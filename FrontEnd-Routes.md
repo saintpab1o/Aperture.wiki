@@ -1,9 +1,17 @@
 -  `  Root`
+   -  `  App`
 
+        
          - NavBar
          - Main Component
          - Footer
+
+<br>
    
+-  `  /`
+
+        - Main
+
 
 
 -  `  /login`
@@ -12,21 +20,51 @@
 
 -  `  /signup`
 
-        -   SessionForm
+        - SessionForm
 
 
 -  `  /:username`
 
-         -   User Profile Page
+         -   User Show Page
+         -   Follow Index
          -   PhotoIndex
             -   PhotoIndexItem
+         
 
 
 
 -  `  /home`
 
-    -    PhotoIndex
-        -   PhotoIndexItem
+         
+         -   PhotoIndex
+            -   PhotoIndexItem
+
+
+-  `  /photos/new`
+
+         
+         -   UploadPhotoForm
+
+
+-  `  /photos/:photoid/edit`
+
+         
+         -   EditPhotoForm
+
+
+-  `  /photos/:photoid/`
+
+         
+         -   PhotoShowPage
+         -   LikeIndex
+         -   ViewIndex
+    
+
+
+
+
+
+
 
 
 
