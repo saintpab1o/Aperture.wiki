@@ -56,8 +56,8 @@
 
          
          -   PhotoShowPage
-         -   LikeIndex
-         -   ViewIndex
+            -   LikeIndex
+            -   ViewIndex
     
 
 
