@@ -41,7 +41,7 @@
 |-------------|-----------|-----------------------|
 | id          | interger  | not null, primary key |
 | follower_id | interger  | not null, indexed, foreign key |
-| followee_id | interger  | not null, indexed, foreign key|
+| following_id | interger  | not null, indexed, foreign key|
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
