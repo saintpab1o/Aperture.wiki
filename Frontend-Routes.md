@@ -11,16 +11,18 @@
 -  `  /`
 
         - Main
+          -footer
+          -header
 
 
 
 -  `  /login`
 
-        - SessionForm
+        - Login Session Form
 
 -  `  /signup`
 
-        - SessionForm
+        - Signup Session Form
 
 
 -  `  /:username`
