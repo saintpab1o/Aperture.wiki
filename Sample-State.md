@@ -1,5 +1,6 @@
 
-  Entities: 
+  ```
+Entities: 
 
     users: {
       1: {
@@ -11,9 +12,8 @@
         following_id: [],      (I'm following these people)
       },
 
-<br>
 
-      2: {
+      5: {
         id: 5,
         username: "annieleibovitz",
         email: "annieleibovitz@apeture.com",
@@ -21,9 +21,8 @@
         followers_id: [15],      (these people follow me)
         following_id: [1,15],    (I'm following these people)
       },
-<br>
 
-      3: {
+      15: {
         id: 15,
         username: "richardavedon",
         email: "richardavedon@aperture.com",
@@ -33,11 +32,10 @@
       }
     },
 
-<br>
 
     photos: {
 
-      11: {
+      23: {
         id: 23,
         caption: "Aurora"
         location: "Iceland
@@ -47,9 +45,9 @@
         created_at: "5 minuets ago"
 
     },
-<br>
 
-      12: {
+
+      1: {
         id: 1,
         caption: "Brooklyn Bridge"
         location: "NYC"
@@ -58,9 +56,9 @@
         liker_ids ;[5,15],
         created_at: "20 days ago"
       },
-<br>
 
-      13: {
+
+      2: {
         id: 2,
         caption: "WTC"
         location: "Financial District"
@@ -70,17 +68,17 @@
         created_at: "3 months days ago"
       },
   
-<br>
+
 
 
   ui: {
     loading: true/false
   },
-<br>
+
   errors: {
     login: ["Incorrect username or password"],
   },
-<br>
+
   session: { id: 1 }
 }
 
