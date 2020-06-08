@@ -10,6 +10,8 @@
  ##  Users
 
     GET /api/users - returns user details
+    GET /api/users/followers - get request for accounts following me
+    GET /api/users/follows - get request for accounts I follow
     POST /api/users - create a new user
 
 
@@ -22,6 +24,7 @@
 
     GET /api/photos/:id - view a single photo
     GET /api/photos - view all photos
+    GET /api/photo/:id/likes - get request for accounts liking photo
     POST /api/photos - post a photo
     PATCH /api/photo/:id - update photo caption/location
     DELETE /api/photo/:id - delete photo
